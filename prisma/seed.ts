@@ -6855,6 +6855,7 @@ const herbs = [
     uses: "Spice, Blood sugar and cholesterol (studied), Mouth ulcers (gel, studied), Heavy periods (traditional Persian)",
     properties: "Tangy and astringent; rich in tannins, flavonoids and organic acids",
     cautions: "No established dose; trials used about 3 g a day for up to 12 weeks.",
+    imageUrl: "/herbs/sumac.jpg",
   },
   {
     name: "Smooth Sumac",

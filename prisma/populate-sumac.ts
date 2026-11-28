@@ -7,7 +7,6 @@ import { run } from "./lib/populate-herb";
 // spice and remedy in the Middle East (Fumagalli et al.) and a 2026 trial
 // protocol describing its place in Persian medicine (Mojahedi et al.).
 // Not the same plant as Smooth Sumac (Rhus glabra) or poison sumac.
-// No illustration yet: imageUrl is left empty until the user sends one.
 
 run({
   name: "Sumac",

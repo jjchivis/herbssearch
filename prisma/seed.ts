@@ -6847,6 +6847,25 @@ const herbs = [
     cautions: "Celery is a common food allergen and can cause severe reactions; it can also make skin sensitive to sunlight.",
     imageUrl: "/herbs/celery-seed.jpg",
   },
+  {
+    name: "Sumac",
+    scientificName: "Rhus coriaria",
+    category: "Culinary",
+    summary: "A Mediterranean and Middle Eastern shrub whose tangy, dark red ground fruit is a popular spice. Trials suggest it can improve blood sugar and cholesterol, and a sumac gel helped mouth ulcers heal.",
+    uses: "Spice, Blood sugar and cholesterol (studied), Mouth ulcers (gel, studied), Heavy periods (traditional Persian)",
+    properties: "Tangy and astringent; rich in tannins, flavonoids and organic acids",
+    cautions: "No established dose; trials used about 3 g a day for up to 12 weeks.",
+  },
+  {
+    name: "Smooth Sumac",
+    scientificName: "Rhus glabra",
+    category: "Medicinal",
+    summary: "A North American shrub used in Native American folk medicine and smoked in pipes for at least 1,400 years. Lab studies show its branches and leaves act against bacteria and fungi; it hasn't been tested in people.",
+    uses: "Folk medicine (Native American), Smoking mixtures (historical), Infections (lab research only)",
+    properties: "Rich in tannins, gallic acid and methyl gallate",
+    cautions: "No safety studies in people.",
+    imageUrl: "/herbs/smooth-sumac.jpg",
+  },
 ];
 
 async function main() {

@@ -5,7 +5,9 @@ import { run } from "./lib/populate-herb";
 // al. 1992 antibacterial, 1994 antifungal), a 1994 study isolating its
 // antibacterial compounds (Saxena et al.), a 2020 residue analysis of a
 // ~1,430-year-old pipe (Brownstein et al.) and a 2026 lab study of its leaf
-// tannins (Okła et al.). No human trials exist.
+// tannins (Okła et al.), plus a 2024 rat study of its polyphenol extract on
+// heart damage and mitochondria (Gayibov et al., Plant Science Today; not
+// indexed in PubMed, cited by DOI). No human trials exist.
 // The Native American Ethnobotany Database was unreachable when this page was
 // written (DNS failure, 2026-11-28); add its records when it's back.
 
@@ -74,6 +76,16 @@ run({
       sourceType: "peer_reviewed",
       tier: "TIER_3_PEER_REVIEWED",
     },
+    gayibov2024: {
+      title: "Antioxidant and cardioprotective properties of polyphenolic plant extract of Rhus glabra L.",
+      author: "Gayibov UG, Gayibova SN, Karimjonov HM, Abdullaev AA, Abduazimova DS, Rakhimov RN, et al.",
+      journal: "Plant Science Today",
+      publicationDate: "2024-08-18",
+      doi: "10.14719/pst.3442",
+      url: "https://doi.org/10.14719/pst.3442",
+      sourceType: "peer_reviewed",
+      tier: "TIER_3_PEER_REVIEWED",
+    },
   },
   synonyms: [
     { name: "Scarlet Sumac", type: "COMMON_NAME" },
@@ -120,6 +132,12 @@ run({
       summary:
         "In lab tests, a tannin-rich leaf extract was a strong antioxidant. It killed cervical cancer cells while barely affecting normal cells, and slowed the growth of several bacteria, including a tooth-decay germ. These are early lab findings only.\n\nTechnical detail: DPPH antiradical activity comparable to or exceeding vitamin C and Trolox; cytotoxic to HeLa cells with little effect on MRC-5 fibroblasts; MIC 2–125 µg/mL for Gram-positive and 125–500 µg/mL for Gram-negative bacteria, including Streptococcus mutans.",
       source: "okla2026",
+    },
+    {
+      category: "PRECLINICAL",
+      summary:
+        "In an animal study, a polyphenol extract of smooth sumac (polyphenols are antioxidant plant compounds) protected against heart damage caused by a large dose of adrenaline. Blood markers of heart and liver damage were lower than in untreated animals, and blood fat measures linked to heart risk improved.\n\nIn liver cells taken from rats, the extract was a strong antioxidant and protected the cells' energy-producing parts (mitochondria) from damage. These results haven't been tested in people.\n\nTechnical detail: DPPH IC50 18.4 ± 1.4 µL; inhibited lipid peroxidation (malondialdehyde) in isolated rat liver mitochondria and acted on mitochondrial K+ATP channels and the permeability transition pore. In adrenaline-induced ischemia, ALT, AST, CK and LDH fell vs the ischemic group, with improved atherogenic, cardioprotective and coronary risk indices.",
+      source: "gayibov2024",
     },
   ],
   safety: [],

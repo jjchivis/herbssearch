@@ -124,7 +124,7 @@ run({
     {
       category: "PRECLINICAL",
       summary:
-        "Scientists isolated three bacteria-fighting compounds from smooth sumac, including methyl gallate and gallic acid.\n\nTechnical detail: bioassay-guided fractionation of a methanol extract tested against 11 microorganisms; isolated methyl gallate, 4-methoxy-3,5-dihydroxybenzoic acid (MIC 25 µg/mL) and gallic acid (MIC > 1000 µg/mL).",
+        "Scientists isolated three bacteria-fighting compounds from smooth sumac. The strongest was methyl gallate. Gallic acid, the best known of the three, was much weaker.\n\nTechnical detail: bioassay-guided fractionation of a methanol extract tested against 11 microorganisms, including Gram-positive and Gram-negative bacteria; isolated methyl gallate (MIC 12.5 µg/mL), 4-methoxy-3,5-dihydroxybenzoic acid (MIC 25 µg/mL) and gallic acid (MIC > 1000 µg/mL).",
       source: "saxena1994",
     },
     {

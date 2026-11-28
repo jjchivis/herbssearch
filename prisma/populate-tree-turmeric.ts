@@ -6,7 +6,9 @@ import { run } from "./lib/populate-herb";
 // aristata + Silybum marianum combination for high cholesterol (Tóth et al.),
 // a 2023 meta-analysis of Berberis species in metabolic syndrome (Roshanravan
 // et al.), a 6-month randomized trial in statin-intolerant patients (Derosa et
-// al. 2015) and the NCCIH goldenseal fact sheet for the berberine warning.
+// al. 2015), the NCCIH goldenseal fact sheet for the berberine warning, and
+// the RxList tree turmeric monograph (uses, pregnancy, breastfeeding,
+// newborn and drug-interaction warnings).
 // Not a turmeric (Curcuma): it's a spiny barberry with yellow wood.
 
 run({
@@ -73,10 +75,20 @@ run({
       sourceType: "government",
       tier: "TIER_1_GOVERNMENT",
     },
+    rxlist: {
+      title: "Tree Turmeric: Health Benefits, Side Effects, Uses, Dose & Precautions",
+      organization: "RxList (Internet Brands)",
+      url: "https://www.rxlist.com/supplements/tree_turmeric.htm",
+      sourceType: "secondary",
+      tier: "TIER_5_SECONDARY",
+    },
   },
   synonyms: [
     { name: "Indian Barberry", type: "COMMON_NAME" },
     { name: "Daruharidra", type: "TRADITIONAL_NAME", region: "India (Ayurveda)" },
+    { name: "Daruhaldi", type: "REGIONAL_NAME", region: "India" },
+    { name: "Nepal Barberry", type: "COMMON_NAME" },
+    { name: "Ophthalmic Barberry", type: "COMMON_NAME" },
   ],
   constituents: [{ name: "Berberine", slug: "berberine", type: "alkaloid" }],
   traditions: [
@@ -91,6 +103,12 @@ run({
       summary:
         "Tree turmeric, or Indian barberry, is a spiny shrub from the Indian subcontinent with yellow flowers and red to purple berries. Despite its name, it isn't related to turmeric; it belongs to the barberry family.\n\nIn Ayurveda and other traditional medicine systems, including in the Middle East, it's used for:\n- Liver and pancreas problems\n- Skin infections\n- Diabetes\n- Eye inflammation (conjunctivitis)",
       source: "marchelak2025",
+    },
+    {
+      category: "TRADITIONAL",
+      summary:
+        "The fruit, stems, leaves, wood, root and root bark are all used as medicine. People take tree turmeric for:\n- Heart failure\n- Liver disease and jaundice\n- Malaria\n- Trachoma (an eye infection that can cause blindness)\n- Skin diseases\n- Heavy periods\n- Stomach upsets and diarrhea\n\nIt's also put on the skin for burns and wounds. A US supplement reference rates the evidence for every one of these uses as insufficient.",
+      source: "rxlist",
     },
     {
       category: "PRECLINICAL",
@@ -129,6 +147,40 @@ run({
       description:
         "Berberine-containing herbs may change how the body processes many medicines. In one study, goldenseal extract lowered levels of the diabetes drug metformin by about 25%, enough to affect blood sugar control. If you take any medicine, talk with your health care provider before using tree turmeric.",
       source: "nccih",
+    },
+    {
+      category: "PREGNANCY",
+      description:
+        "Tree turmeric is considered unsafe during pregnancy. Berberine can cross the placenta and may harm the unborn baby. Newborns exposed to berberine have developed kernicterus, a rare type of brain damage linked to severe jaundice.\n\nTechnical detail: berberine may stop the liver from clearing bilirubin quickly enough.",
+      source: "rxlist",
+    },
+    {
+      category: "BREASTFEEDING",
+      description: "Tree turmeric is considered unsafe while breastfeeding. Berberine can pass to the baby through breast milk and may harm them.",
+      source: "rxlist",
+    },
+    {
+      category: "CONTRAINDICATION",
+      description: "Tree turmeric is considered unsafe for newborn babies, because berberine can cause kernicterus (brain damage linked to severe jaundice).",
+      source: "rxlist",
+    },
+    {
+      category: "DRUG_INTERACTION",
+      description:
+        "Don't take tree turmeric with cyclosporine (Neoral, Sandimmune), a medicine used after organ transplants. Tree turmeric may slow how fast the body breaks it down, leading to too much cyclosporine and more side effects. This is rated a major interaction.",
+      source: "rxlist",
+    },
+    {
+      category: "DRUG_INTERACTION",
+      description:
+        "Be careful combining tree turmeric with medicines the liver breaks down through the same pathway. It may raise their levels and side effects. Examples include:\n- Lovastatin (for cholesterol)\n- Clarithromycin (an antibiotic)\n- Indinavir (for HIV)\n- Sildenafil (Viagra)\n- Triazolam (a sleeping pill)\n\nTechnical detail: rated a moderate interaction with cytochrome P450 3A4 (CYP3A4) substrates.",
+      source: "rxlist",
+    },
+    {
+      category: "DOSAGE",
+      description:
+        "There isn't enough information to know whether tree turmeric is safe for adults in medicinal amounts, or to set a dose.",
+      source: "rxlist",
     },
   ],
   symptoms: [

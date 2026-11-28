@@ -6874,7 +6874,7 @@ const herbs = [
     summary: "A spiny barberry from the Indian subcontinent with bright yellow wood; despite its name, it isn't a turmeric. Known in Ayurveda as daruharidra, it's rich in berberine, and trials of its root extract combined with milk thistle lowered cholesterol and blood sugar.",
     uses: "Liver problems, skin and eye infections (Ayurveda), High cholesterol (studied), Blood sugar (studied)",
     properties: "Bitter; root and wood rich in berberine",
-    cautions: "Its berberine can harm newborns, so avoid it in pregnancy and breastfeeding. It may interact with medicines such as metformin.",
+    cautions: "Its berberine can harm newborns, so it's considered unsafe in pregnancy, breastfeeding and for babies. Don't combine it with cyclosporine; it may also affect metformin and other medicines.",
     imageUrl: "/herbs/tree-turmeric.jpg",
   },
 ];

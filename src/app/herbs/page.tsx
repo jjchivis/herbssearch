@@ -36,7 +36,9 @@ function firstValue(value: string | string[] | undefined) {
 
 // Common abbreviations people type, searched as the topic name they stand for.
 // Short terms like "uti" would otherwise match inside unrelated words ("therapeutic").
-const SEARCH_ALIASES: Record<string, string> = {
+// A list searches every word in it, for conditions herbs describe in different words.
+const ERECTILE_DYSFUNCTION_TERMS = ["erectile", "impotence", "impotency"];
+const SEARCH_ALIASES: Record<string, string | string[]> = {
   uti: "urinary tract infection",
   utis: "urinary tract infection",
   hypertension: "high blood pressure",
@@ -76,7 +78,22 @@ const SEARCH_ALIASES: Record<string, string> = {
   "anti-cancer": "cancer research",
   "anti cancer": "cancer research",
   cancers: "cancer research",
+  // Older herb texts say "impotence"; newer ones say "erectile dysfunction".
+  // "ed" alone would otherwise match inside almost every word.
+  "erectile dysfunction": ERECTILE_DYSFUNCTION_TERMS,
+  erectile: ERECTILE_DYSFUNCTION_TERMS,
+  ed: ERECTILE_DYSFUNCTION_TERMS,
+  impotence: ERECTILE_DYSFUNCTION_TERMS,
+  impotent: ERECTILE_DYSFUNCTION_TERMS,
+  impotency: ERECTILE_DYSFUNCTION_TERMS,
 };
+
+// The words a search looks for: an alias's words, or what the visitor typed.
+function searchTerms(q: string): string[] {
+  const alias = SEARCH_ALIASES[q.trim().toLowerCase()];
+  if (alias) return Array.isArray(alias) ? alias : [alias];
+  return q ? [q] : [];
+}
 
 function libraryHref(params: { category?: string; q?: string; bodySystem?: string }) {
   const sp = new URLSearchParams();
@@ -91,7 +108,7 @@ function libraryHref(params: { category?: string; q?: string; bodySystem?: strin
 // touch the database. The deployment is part of the key, so each new
 // deployment (including a plain redeploy) starts with fresh herb lists.
 const loadLibrary = unstable_cache(
-  async (category: string, bodySystem: string, term: string) => {
+  async (category: string, bodySystem: string, terms: string[]) => {
     const [herbs, categories, bodySystems] = await Promise.all([
       prisma.herb.findMany({
         where: {
@@ -104,17 +121,17 @@ const loadLibrary = unstable_cache(
                   },
                 }
               : {},
-            term
+            terms.length
               ? {
-                  OR: [
-                    { name: { contains: term, mode: "insensitive" } },
-                    { scientificName: { contains: term, mode: "insensitive" } },
-                    { uses: { contains: term, mode: "insensitive" } },
-                    { summary: { contains: term, mode: "insensitive" } },
+                  OR: terms.flatMap((term) => [
+                    { name: { contains: term, mode: "insensitive" as const } },
+                    { scientificName: { contains: term, mode: "insensitive" as const } },
+                    { uses: { contains: term, mode: "insensitive" as const } },
+                    { summary: { contains: term, mode: "insensitive" as const } },
                     // Other names (e.g. "lingzhi", "bitter melon") and symptom topics (e.g. "blood pressure")
-                    { synonyms: { some: { name: { contains: term, mode: "insensitive" } } } },
-                    { symptoms: { some: { symptom: { name: { contains: term, mode: "insensitive" } } } } },
-                  ],
+                    { synonyms: { some: { name: { contains: term, mode: "insensitive" as const } } } },
+                    { symptoms: { some: { symptom: { name: { contains: term, mode: "insensitive" as const } } } } },
+                  ]),
                 }
               : {},
           ],
@@ -157,9 +174,9 @@ export default async function HerbLibraryPage({
   const q = firstValue(params.q).slice(0, MAX_QUERY_LENGTH);
   const category = firstValue(params.category).slice(0, MAX_QUERY_LENGTH);
   const bodySystem = firstValue(params.bodySystem).slice(0, MAX_QUERY_LENGTH);
-  const term = SEARCH_ALIASES[q.trim().toLowerCase()] ?? q;
+  const terms = searchTerms(q);
 
-  const { herbs, categories, bodySystems } = await loadLibrary(category, bodySystem, term);
+  const { herbs, categories, bodySystems } = await loadLibrary(category, bodySystem, terms);
 
   const isFiltered = Boolean(q || category || bodySystem);
   const activeBodySystem = bodySystems.find((b) => b.slug === bodySystem);

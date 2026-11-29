@@ -5,7 +5,12 @@ import { run } from "./lib/populate-herb";
 // pigmentation activity (Leite et al.), a 2026 lab study of leaf fatty acids
 // and cancer cells (Brites et al.), a 2025 leaf-extract characterization (Dias
 // et al.) and a 2025 food study using it as a natural antioxidant in sausages
-// (da Silva et al.). No human studies exist.
+// (da Silva et al.). No human studies exist. Folk bandage use from a People's
+// Pharmacy column (Graedon); eating, skin-irritation and mullein look-alike
+// notes from a web article the user supplied, which appears to be hosted on
+// projectxeros.org (its exact page address wasn't available). The article's
+// unsupported claims (battlefield history, blood-stopping, antiseptic, eczema
+// and respiratory uses) were deliberately left out.
 
 run({
   name: "Lamb's Ear",
@@ -61,6 +66,21 @@ run({
       sourceType: "peer_reviewed",
       tier: "TIER_3_PEER_REVIEWED",
     },
+    peoplespharmacy: {
+      title: "Sore Infected Finger Responds to Lambs Ear Leaf",
+      author: "Graedon J",
+      organization: "The People's Pharmacy",
+      url: "https://www.peoplespharmacy.com/articles/sore-infected-finger-responds-to-lambs-ear-leaf",
+      sourceType: "secondary",
+      tier: "TIER_5_SECONDARY",
+    },
+    projectxeros: {
+      title: "Lambs ear: the biological bandage (web article; exact page address not available)",
+      organization: "projectxeros.org",
+      url: "https://projectxeros.org/",
+      sourceType: "secondary",
+      tier: "TIER_5_SECONDARY",
+    },
     dasilva2025: {
       title: "Lipid Oxidative Stability of Fresh Pork Sausages Enriched With Peixinho Da Horta (Stachys byzantina K. Koch) Extracts Obtained via Natural Deep Eutectic Solvents (NADES)",
       author: "da Silva MGC, Almeida VC, Brito NLH, Trelha SG, Cardoso FAR, Droval AA",
@@ -97,6 +117,18 @@ run({
       source: "dasilva2025",
     },
     {
+      category: "TRADITIONAL",
+      summary:
+        "Lamb's ear's soft, woolly leaves have long been laid on cuts and sore skin as a natural bandage, sometimes crushed first into a poultice. In one reader's report, a fresh leaf placed on a sore, infected finger eased the pain within minutes. This is folk use and personal experience, not tested treatment.",
+      source: "peoplespharmacy",
+    },
+    {
+      category: "TRADITIONAL",
+      summary:
+        "The leaves are edible. Young leaves can be eaten raw in salads, and larger ones steamed as a green or battered and fried. Their flavor is described as mild, somewhat like cucumber.\n\nThis comes from a general web article, not from research.",
+      source: "projectxeros",
+    },
+    {
       category: "PRECLINICAL",
       summary:
         "In lab tests, lamb's ear extracts blocked tyrosinase, the enzyme that makes skin pigment, and slowed enzymes that break down the skin's support structure. They also acted as antioxidants and absorbed UV light. The authors suggest it could be a cosmetic ingredient for dark spots and skin ageing, but it hasn't been tested on people.\n\nTechnical detail: dichloromethane fraction IC50 63.5 µg/mL (tyrosinase), 369 µg/mL (hyaluronidase), 40% elastase inhibition at 500 µg/mL; rich in verbascoside (204 mg/g) and chlorogenic acid (24 mg/g).",
@@ -116,6 +148,18 @@ run({
         "In lab tests, lamb's ear leaf extracts weren't toxic to human skin cells or other normal cells at the strengths tested. However, there are no safety studies in people.\n\nTechnical detail: no cytotoxicity in HaCaT keratinocytes up to 200 µg/mL; none in umbilical cord cells or murine fibroblasts.",
       source: "dias2025",
     },
+    {
+      category: "ALLERGY",
+      description:
+        "The woolly hairs on the leaves may irritate sensitive skin, and some people may be allergic. Try it on a small patch of skin first. Don't rely on it for deep wounds or wounds showing signs of infection.\n\nThis advice comes from a general web article, not from research.",
+      source: "projectxeros",
+    },
+    {
+      category: "CONTAMINATION",
+      description:
+        "Lamb's ear can be confused with mullein, another plant with soft, silvery, fuzzy leaves. Lamb's ear grows low and spreads into mats, with tongue-shaped leaves and purple-pink flowers. Mullein grows a tall spike of yellow flowers in its second year and has much bigger leaves.",
+      source: "projectxeros",
+    },
   ],
   symptoms: [
     { slug: "wounds-and-burns", notes: "Used in Iran as a decoction for infected wounds; its genus is known as woundwort." },
@@ -123,6 +167,7 @@ run({
     { slug: "cancer-research", notes: "Leaf extracts slowed several cancer cell types in the lab." },
   ],
   preparations: [
+    { slug: "poultice", notes: "Fresh leaves are crushed and laid on minor cuts and stings as a folk bandage.", source: "peoplespharmacy" },
     { slug: "decoction", notes: "Used in Iran as a decoction for infected wounds.", source: "pashova2024" },
     { slug: "tea-infusion", notes: "Drunk as a tea in Brazil to reduce inflammation.", source: "pashova2024" },
     { slug: "culinary-preparation", notes: "Used in cooking and valued as a source of nutrients.", source: "brites2026" },

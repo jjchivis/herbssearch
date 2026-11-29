@@ -7427,6 +7427,16 @@ const herbs = [
     cautions: "No randomized trials; effects with diabetes and blood pressure medicines untested.",
     imageUrl: "/herbs/african-moringa.jpg",
   },
+  {
+    name: "Lamb's Ear",
+    scientificName: "Stachys byzantina",
+    category: "Medicinal",
+    summary: "A silvery, woolly-leaved garden plant of the mint family, used in Iran for infected wounds and in Brazil as a tea and in cooking. Lab studies suggest skin and antioxidant benefits, but it hasn't been tested in people.",
+    uses: "Infected wounds (traditional), Inflammation (traditional), Skin ageing and dark spots (lab research)",
+    properties: "Leaves rich in verbascoside and chlorogenic acid",
+    cautions: "No human safety studies; extracts weren't toxic to cells in the lab.",
+    imageUrl: "/herbs/lambs-ear.jpg",
+  },
 ];
 
 async function main() {

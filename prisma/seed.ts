@@ -7297,6 +7297,36 @@ const herbs = [
     cautions: "Often adulterated with other Swertia species. No human trials.",
     imageUrl: "/herbs/chirata.jpg",
   },
+  {
+    name: "Marcela",
+    scientificName: "Achyrocline satureioides",
+    category: "Medicinal",
+    summary: "A small daisy-family plant of southern South America whose flower tea is a popular remedy for colds. In one trial, marcela tea helped sore throats and sneezing clear up faster.",
+    uses: "Colds and sore throat (traditional and studied), Anxiety and sleep (folk use in pillows)",
+    properties: "Aromatic flower heads rich in flavonoids such as quercetin",
+    cautions: "One person in a trial stopped because of mild stomach discomfort. Safety in pregnancy is unknown.",
+    imageUrl: "/herbs/marcela.jpg",
+  },
+  {
+    name: "Greater Celandine",
+    scientificName: "Chelidonium majus",
+    category: "Medicinal",
+    summary: "A yellow-flowered poppy-family plant long used for stomach and bile complaints. European regulators concluded that taking it by mouth is too risky because it can cause hepatitis.",
+    uses: "Stomach and bile complaints (traditional; no longer recommended), Cough and spasms (traditional Chinese)",
+    properties: "Orange sap rich in alkaloids such as sanguinarine and chelerythrine",
+    cautions: "Can cause hepatitis when taken by mouth. European regulators judged its risks to outweigh its benefits.",
+    imageUrl: "/herbs/greater-celandine.jpg",
+  },
+  {
+    name: "Mutamba",
+    scientificName: "Guazuma ulmifolia",
+    category: "Medicinal",
+    summary: "A Latin American tree whose bark is used in folk medicine for diarrhea, coughs and stomach and heart problems. Animal studies show mixed results, and it hasn't been tested in people.",
+    uses: "Diarrhea (traditional and animal research), Coughs (traditional), Cholesterol (animal research)",
+    properties: "Bark rich in condensed tannins (proanthocyanidins)",
+    cautions: "No human studies. Bark extracts worsened some inflammation and hormone measures in mice.",
+    imageUrl: "/herbs/mutamba.jpg",
+  },
 ];
 
 async function main() {

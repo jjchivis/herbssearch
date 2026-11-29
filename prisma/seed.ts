@@ -7117,6 +7117,15 @@ const herbs = [
     cautions: "Can cause allergic reactions, including anaphylaxis, especially in people with allergies or asthma and in beekeepers.",
     imageUrl: "/herbs/royal-jelly.jpg",
   },
+  {
+    name: "Eriosema",
+    scientificName: "Eriosema kraussianum",
+    category: "Medicinal",
+    summary: "A South African pea-family plant whose root, uBangalala, has been used by Zulu people for centuries to treat impotence. A root compound relaxed rabbit penile tissue in the lab, but it has never been tested in people.",
+    uses: "Impotence (traditional Zulu), Blood sugar (animal research)",
+    properties: "Root rich in pyrano-isoflavones (kraussianones)",
+    cautions: "Its safety and side effects in people are unknown.",
+  },
 ];
 
 async function main() {

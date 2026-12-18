@@ -15,6 +15,7 @@ import { ShareButtons } from "@/components/herbal-kitchen/share-buttons";
 import { VideoCard } from "@/components/herbal-kitchen/video-card";
 import { KitchenStructuredData } from "@/components/herbal-kitchen/structured-data";
 import { herbPath } from "@/lib/herb-slugs";
+import { NewsletterSignup } from "@/components/marketplace/newsletter-signup";
 
 export function generateStaticParams() {
   return publishedVideos().map((v) => ({ slug: v.slug }));
@@ -126,6 +127,10 @@ export default async function KitchenVideoPage({ params }: PageProps<"/herbal-ki
           </div>
         </section>
       )}
+
+      <div data-print-hide>
+        <NewsletterSignup source="herbal-kitchen" />
+      </div>
 
       <p className="text-sm text-[var(--muted)]" data-print-hide>
         <Link href="/herbal-kitchen" className="hover:text-[var(--highlight)]">

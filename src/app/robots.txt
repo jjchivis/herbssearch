@@ -22,6 +22,7 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
+Disallow: /email/
 # Library search results are endless duplicate pages; herb, topic and filter
 # pages stay crawlable.
 Disallow: /herbs?q=

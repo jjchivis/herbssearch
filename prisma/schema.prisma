@@ -305,3 +305,94 @@ model SafetyRecord {
   @@index([herbId])
   @@index([category])
 }
+
+// ---------------------------------------------------------------------------
+// Marketplace waitlist, newsletter and consumer survey (before the marketplace
+// opens). One row per email address. Consents are stored separately: the
+// launch notice (launchNotify) and ongoing marketing email (marketingConsent).
+// Neither is ever emailed until the address is confirmed (emailVerifiedAt) and
+// not unsubscribed (unsubscribedAt). Nothing here is exposed by a public API.
+// ---------------------------------------------------------------------------
+
+model Subscriber {
+  id           String  @id @default(cuid())
+  // Trimmed and lower-cased, so one person can't be stored twice.
+  email        String  @unique
+  firstName    String?
+  // Where they first signed up: "homepage", "marketplace", "footer", ...
+  source       String
+  utmSource    String?
+  utmMedium    String?
+  utmCampaign  String?
+  // Host name of the site that referred them (never the full address).
+  referrerHost String?
+
+  // Marketplace launch notice.
+  launchNotify     Boolean   @default(false)
+  waitlistJoinedAt DateTime?
+
+  // Herbal education, recipes, product updates and offers.
+  marketingConsent        Boolean   @default(false)
+  marketingConsentAt      DateTime?
+  // Where consent was given and which wording they agreed to.
+  marketingConsentSource  String?
+  marketingConsentVersion String?
+
+  // A confirmed address requesting something new (or re-subscribing after
+  // unsubscribing) waits here until the new confirmation link is used, so
+  // nobody can sign someone else up to more email.
+  pendingLaunchNotify     Boolean @default(false)
+  pendingMarketingConsent Boolean @default(false)
+
+  emailVerifiedAt    DateTime?
+  confirmationSentAt DateTime?
+  unsubscribedAt     DateTime?
+  surveyCompletedAt  DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  surveyResponse SurveyResponse?
+
+  @@index([createdAt])
+  @@index([source])
+}
+
+model SurveyResponse {
+  id                String      @id @default(cuid())
+  // Set when the person came from the waitlist; otherwise anonymous.
+  subscriberId      String?     @unique
+  subscriber        Subscriber? @relation(fields: [subscriberId], references: [id], onDelete: SetNull)
+  productCategories String[]
+  productOther      String?
+  botanicals        String[]
+  botanicalsOther   String?
+  purchaseFrequency String?
+  priorities        String[]
+  priceRange        String?
+  channels          String[]
+  channelsOther     String?
+  source            String?
+  createdAt         DateTime    @default(now())
+
+  @@index([createdAt])
+}
+
+// Counts survey openings that got a first answer, for the completion rate.
+model SurveyStart {
+  id          String    @id @default(cuid())
+  createdAt   DateTime  @default(now())
+  completedAt DateTime?
+
+  @@index([createdAt])
+}
+
+// Fixed-window rate limits for the public forms. `key` is a keyed hash of the
+// form name and visitor IP, so no IP addresses are stored.
+model FormRateLimit {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+
+  @@index([resetAt])
+}

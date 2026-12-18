@@ -5,6 +5,7 @@ import { FadeIn } from "@/components/motion/fade-in";
 import { HerbImage } from "@/components/herb-image";
 import { absoluteUrl } from "@/lib/site-url";
 import { herbPath } from "@/lib/herb-slugs";
+import { MarketplaceAnnouncement } from "@/components/marketplace/marketplace-announcement";
 
 // Search and sharing details for the homepage only; other pages keep the
 // site-wide defaults from the root layout. The share picture still comes from
@@ -216,6 +217,9 @@ export default async function HomePage() {
           </p>
         </div>
       </section>
+
+      {/* MARKETPLACE ANNOUNCEMENT */}
+      <MarketplaceAnnouncement />
 
       {/* FEATURED HERB */}
       {featured && (

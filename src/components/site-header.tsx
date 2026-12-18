@@ -32,6 +32,12 @@ export function SiteHeader() {
           <Link href="/herbal-kitchen" className="hover:text-[var(--foreground)]">
             The Herbal Kitchen
           </Link>
+          <Link href="/marketplace" className="group inline-flex items-center gap-1.5 hover:text-[var(--foreground)]">
+            Marketplace
+            <span className="rounded-full border border-[var(--highlight)]/40 px-1.5 py-px font-mono text-[9px] tracking-[0.12em] text-[var(--highlight)] uppercase">
+              Coming Soon
+            </span>
+          </Link>
           <Link href="/contact" className="hover:text-[var(--foreground)]">
             Contact Us
           </Link>

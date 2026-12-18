@@ -6,6 +6,7 @@ import { RecipeActions } from "@/components/herbal-kitchen/recipe-actions";
 import { ShopTheRecipe } from "@/components/herbal-kitchen/shop-the-recipe";
 import { VideoLibrary } from "@/components/herbal-kitchen/video-library";
 import { Sprig } from "@/components/herbal-kitchen/sprig";
+import { NewsletterSignup } from "@/components/marketplace/newsletter-signup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/herbal-kitchen" },
@@ -95,6 +96,11 @@ export default function HerbalKitchenPage() {
           <VideoLibrary videos={videos} />
         </div>
       </section>
+
+      {/* NEWSLETTER */}
+      <div className="mx-auto w-full max-w-5xl px-6 py-12 sm:py-16">
+        <NewsletterSignup source="herbal-kitchen" />
+      </div>
     </main>
   );
 }

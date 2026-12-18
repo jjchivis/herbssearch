@@ -19,6 +19,9 @@ const SECTION_PAGES = [
   "/glossary",
   "/herbal-kitchen",
   "/contact",
+  "/marketplace",
+  "/marketplace/survey",
+  "/privacy",
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

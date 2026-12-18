@@ -2,6 +2,9 @@
 // site footer. Change them here and both places update.
 export const BUSINESS_NAME = "Herbs Search, LLC";
 
+// General enquiries, privacy requests and replies to our emails.
+export const BUSINESS_EMAIL = "support@herbssearch.com";
+
 // 67HERBS on a phone keypad is 674-3727.
 export const BUSINESS_PHONE = {
   display: "1-800-674-3727",

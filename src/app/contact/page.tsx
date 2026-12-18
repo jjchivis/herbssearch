@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { BUSINESS_ADDRESS, BUSINESS_MAP_URL, BUSINESS_NAME, BUSINESS_PHONE } from "@/lib/business";
+import { BUSINESS_ADDRESS, BUSINESS_EMAIL, BUSINESS_MAP_URL, BUSINESS_NAME, BUSINESS_PHONE } from "@/lib/business";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "How to get in touch with HerbsSearch.",
 };
 
-const EMAIL = "support@herbssearch.com";
+const EMAIL = BUSINESS_EMAIL;
 
 // Antique parchment matching the "Contact Us" plaque in the banner: a pale
 // cream centre fading to gold edges. Fixed colours so it reads the same in

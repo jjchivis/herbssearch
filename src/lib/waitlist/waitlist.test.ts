@@ -31,7 +31,7 @@ test("unknown sources become 'other'; referrers keep only the host", () => {
 });
 
 test("survey: valid answers pass, unknown choices and >3 priorities fail, empty fails", () => {
-  const good = parseSurvey({ botanicals: ["chamomile", "other"], botanicalsOther: " Tulsi ", priorities: ["organic", "affordable"], priceRange: "5-8" });
+  const good = parseSurvey({ botanicals: ["chamomile", "other"], botanicalsOther: " Tulsi ", priorities: ["organic", "affordable"], priceRange: "7-9" });
   assert.ok(good.ok);
   if (good.ok) {
     assert.equal(good.answers.botanicalsOther, "Tulsi");

@@ -54,9 +54,8 @@ export const PRIORITIES: Choice[] = [
 export const MAX_PRIORITIES = 3;
 
 export const PRICE_RANGES: Choice[] = [
-  { value: "under-5", label: "Under $5" },
-  { value: "5-8", label: "$5–$8" },
-  { value: "9-12", label: "$9–$12" },
+  { value: "7-9", label: "$7–$9" },
+  { value: "10-12", label: "$10–$12" },
   { value: "13-16", label: "$13–$16" },
   { value: "over-16", label: "More than $16 for specialty botanicals" },
   { value: "depends", label: "It depends on the herb" },

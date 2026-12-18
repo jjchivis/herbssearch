@@ -83,6 +83,7 @@ export const SIGNUP_SOURCES = [
   "survey",
   "footer",
   "herbal-kitchen",
+  "about",
 ] as const;
 export type SignupSource = (typeof SIGNUP_SOURCES)[number] | "other";
 

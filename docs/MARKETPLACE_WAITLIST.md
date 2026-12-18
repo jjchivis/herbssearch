@@ -14,6 +14,7 @@ marketplace launch announcement.
 | `/marketplace` | Hero, six **planned** product categories (botanical illustrations, labelled as such), waitlist form, survey link. |
 | `/marketplace/survey` | Six optional questions, about a minute. No health questions; write-ins ask people not to include medical information. |
 | Footer (every page except Herbal Kitchen, `/email/*`, `/admin/*`) | "Rooted in Knowledge. Growing Together." newsletter sign-up. |
+| `/about` | The same newsletter panel (source `about`), reached from the page's "Subscribe to Our Newsletter" button; the footer copy is hidden there. |
 | `/herbal-kitchen` and each recipe page | The same newsletter panel. (The site has no blog yet; add `<NewsletterSignup source="blog" />` there when one exists, and add `"blog"` to `SIGNUP_SOURCES`.) |
 | `/privacy` | Privacy Policy describing exactly what these features do. **Review before going live.** |
 | `/email/confirm`, `/email/confirmed`, `/email/preferences` | Pages reached from email links. Not indexed. |

@@ -6,6 +6,7 @@ import { HerbImage } from "@/components/herb-image";
 import { Sprig } from "@/components/herbal-kitchen/sprig";
 import { TrackOnView, WaitlistCtaLink } from "@/components/marketplace/track";
 import { WaitlistForm } from "@/components/marketplace/waitlist-form";
+import { DEFAULT_OG_IMAGE } from "@/lib/og-image";
 
 const TITLE = "Herbs Search Marketplace — Coming Soon";
 const DESCRIPTION =
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/marketplace" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/marketplace", type: "website" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/marketplace", type: "website", images: [DEFAULT_OG_IMAGE] },
 };
 
 // Planned categories only: nothing here is for sale, in stock, tested or

@@ -19,6 +19,7 @@ const SECTION_PAGES = [
   "/glossary",
   "/herbal-kitchen",
   "/contact",
+  "/about",
   "/marketplace",
   "/marketplace/survey",
   "/privacy",

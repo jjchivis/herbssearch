@@ -20,6 +20,9 @@ export function SiteFooter() {
           </a>
         </address>
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+          <Link href="/about" className="hover:text-[var(--foreground)]">
+            About Us
+          </Link>
           <Link href="/privacy" className="hover:text-[var(--foreground)]">
             Privacy Policy
           </Link>

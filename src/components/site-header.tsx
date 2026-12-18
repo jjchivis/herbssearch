@@ -38,6 +38,9 @@ export function SiteHeader() {
               Coming Soon
             </span>
           </Link>
+          <Link href="/about" className="hover:text-[var(--foreground)]">
+            About Us
+          </Link>
           <Link href="/contact" className="hover:text-[var(--foreground)]">
             Contact Us
           </Link>

@@ -12,13 +12,13 @@ import { NEWSLETTER_CONSENT_TEXT } from "@/lib/waitlist/options";
 // Signing up sends a confirmation email; nothing else is sent until the
 // address is confirmed.
 
-type Source = "footer" | "herbal-kitchen";
+type Source = "footer" | "herbal-kitchen" | "about";
 
 /**
  * No footer copy on pages that show their own panel, on the pages reached from
  * email links (an unsubscribe page shouldn't ask you to subscribe) or on admin pages.
  */
-const NO_FOOTER_SIGNUP = ["/herbal-kitchen", "/email", "/admin"];
+const NO_FOOTER_SIGNUP = ["/herbal-kitchen", "/about", "/email", "/admin"];
 
 export function FooterNewsletter() {
   const pathname = usePathname();

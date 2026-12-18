@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { HerbImage } from "@/components/herb-image";
 import { Sprig } from "@/components/herbal-kitchen/sprig";
 import { LeafMark } from "@/components/leaf-mark";
 import { WaitlistCtaLink } from "@/components/marketplace/track";
@@ -45,39 +44,39 @@ const FOUNDER = {
   title: "Founder & CEO, Herbs Search, LLC",
 };
 
-// The pictures are botanical illustrations from the library, chosen to suit each part of the site.
+// Photographs chosen to suit each part of the site.
 const FEATURES = [
   {
     title: "Botanical Research Library",
     text: "Explore hundreds of herbs, their traditional uses, scientific research, active compounds, and safety considerations.",
     href: "/herbs",
     cta: "Explore the Herbal Library",
-    image: "/herbs/echinacea.jpg",
-    herb: "echinacea",
+    image: "/brand/about-research-library.jpg",
+    alt: "An antique herbal book open to drawings of chamomile and peppermint, beside a brass microscope, magnifying glass and jars of dried herbs",
   },
   {
     title: "Intelligent Herbal Search",
     text: "Discover botanicals associated with health concerns, body systems, and wellness interests.",
     href: "/topics",
     cta: "Browse health topics",
-    image: "/herbs/peppermint.jpg",
-    herb: "peppermint",
+    image: "/brand/about-herbal-search.jpg",
+    alt: "A laptop showing the Herbs Search homepage on a wooden table with rosemary, mint, a mortar and pestle and jars of dried herbs",
   },
   {
     title: "The Herbal Kitchen",
     text: "Explore herbal recipes, tea preparations, and traditional home apothecary practices.",
     href: "/herbal-kitchen",
     cta: "Visit The Herbal Kitchen",
-    image: "/herbs/chamomile.jpg",
-    herb: "chamomile",
+    image: "/brand/about-herbal-kitchen.jpg",
+    alt: "A cup of chamomile tea on a sunlit kitchen table with fresh mint, sage, a tea strainer and jars of dried chamomile",
   },
   {
     title: "Herbal Education",
     text: "Expand your knowledge through informative articles, visual guides, and educational videos.",
     href: "/preparations",
     cta: "Learn about herbal preparations",
-    image: "/herbs/lavender.jpg",
-    herb: "lavender",
+    image: "/brand/about-herbal-education.jpg",
+    alt: "An open botanical field guide with drawings of echinacea and yarrow, a sketchbook, watercolour paints and a magnifying glass",
     more: [
       { label: "Traditions", href: "/traditions" },
       { label: "Glossary", href: "/glossary" },
@@ -89,8 +88,8 @@ const FEATURES = [
     text: "Discover a curated collection of herbal products, with an emphasis on quality, responsible sourcing, and transparency.",
     href: "/marketplace",
     cta: "Preview the marketplace",
-    image: "/herbs/turmeric.jpg",
-    herb: "turmeric",
+    image: "/brand/marketplace-apothecary.webp",
+    alt: "Illustration of a traditional apothecary with wooden shelves of glass jars, hanging dried herbs and potted plants",
   },
 ];
 
@@ -369,12 +368,17 @@ export default function AboutPage() {
                 key={f.title}
                 className={`grid items-center gap-6 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5 sm:p-6 md:gap-10 ${i % 2 === 1 ? "md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]" : "md:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)]"}`}
               >
-                <HerbImage
-                  src={f.image}
-                  alt={`Botanical illustration of ${f.herb}`}
-                  className={`aspect-[3/2] w-full ${i % 2 === 1 ? "md:order-2" : ""}`}
-                  sizes="(min-width: 768px) 400px, 90vw"
-                />
+                <div
+                  className={`relative aspect-[3/2] w-full overflow-hidden rounded-xl border border-[var(--border)] ${i % 2 === 1 ? "md:order-2" : ""}`}
+                >
+                  <Image
+                    src={f.image}
+                    alt={f.alt}
+                    fill
+                    sizes="(min-width: 768px) 400px, 90vw"
+                    className="object-cover"
+                  />
+                </div>
                 <div className="flex flex-col gap-3">
                   <div className="flex flex-wrap items-center gap-3">
                     <span className="font-mono text-xs tracking-[0.2em] text-[var(--highlight)]">

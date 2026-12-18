@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant, Archivo, IBM_Plex_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { SITE_URL } from "@/lib/site-url";
@@ -47,6 +48,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <div className="flex flex-1 flex-col">{children}</div>
         <SiteFooter />
+        {/* Vercel Web Analytics: counts page views and visitors (no cookies). */}
+        <Analytics />
       </body>
     </html>
   );

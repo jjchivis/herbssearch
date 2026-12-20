@@ -7445,7 +7445,7 @@ const herbs = [
     uses: "Colds, Asthma and wheezing, Blocked nose, Cough, Fever (traditional)",
     properties: "Contains ephedrine, a stimulant",
     cautions: "Supplements with ephedrine alkaloids are banned in the US because of serious risks, including heart attack, stroke and seizures.",
-    imageUrl: null,
+    imageUrl: "/herbs/ephedra.jpg",
   },
   {
     name: "Garcinia Cambogia",
@@ -7455,7 +7455,7 @@ const herbs = [
     uses: "Weight loss supplement, Fish curry, Stomach complaints, Diarrhea (traditional)",
     properties: "Sour fruit rind, Contains hydroxycitric acid (HCA)",
     cautions: "Has been linked to serious liver damage, including liver failure.",
-    imageUrl: null,
+    imageUrl: "/herbs/garcinia-cambogia.jpg",
   },
   {
     name: "Cassia Cinnamon",
@@ -7465,7 +7465,7 @@ const herbs = [
     uses: "Spice, Period pain, Arthritis, Blood sugar (traditional)",
     properties: "Warming spice, Contains cinnamaldehyde and coumarin",
     cautions: "Contains coumarin, which can damage the liver; large or long-term amounts may be a problem, especially with liver disease.",
-    imageUrl: null,
+    imageUrl: "/herbs/cassia-cinnamon.jpg",
   },
   {
     name: "Wild Yam",
@@ -7475,7 +7475,7 @@ const herbs = [
     uses: "Menopausal symptoms, Cramps, Joint pain, Childbirth pain (traditional)",
     properties: "Contains diosgenin, a plant compound used to make hormone medicines",
     cautions: "May act like estrogen: talk with your doctor first if you have a hormone-sensitive cancer.",
-    imageUrl: null,
+    imageUrl: "/herbs/wild-yam.jpg",
   },
   {
     name: "Horny Goat Weed",
@@ -7495,7 +7495,7 @@ const herbs = [
     uses: "Mild stress, Sleep, Anxiety, Toothache and headache (traditional)",
     properties: "Contains alkaloids such as californidine and protopine; calming in animal studies",
     cautions: "May make you drowsy: don't drive if affected, and avoid it in pregnancy, while breastfeeding and under 18.",
-    imageUrl: null,
+    imageUrl: "/herbs/california-poppy.jpg",
   },
   {
     name: "Corydalis",
@@ -7505,7 +7505,7 @@ const herbs = [
     uses: "Pain, Period pain, Trouble sleeping, Stomach ulcers (traditional)",
     properties: "Contains tetrahydropalmatine (THP) and other alkaloids that relieve pain and are sedating",
     cautions: "Can harm the liver at high doses: a review advises no more than 3 g of raw extract a day.",
-    imageUrl: null,
+    imageUrl: "/herbs/corydalis.jpg",
   },
   {
     name: "Anise",
@@ -7515,7 +7515,7 @@ const herbs = [
     uses: "Bloating and wind, Indigestion, Coughs with colds, Hot flashes",
     properties: "Contains anethole; the oil also contains estragole",
     cautions: "Avoid it if you're allergic to fennel, celery, dill or related plants, and don't give anise oil to anyone under 18.",
-    imageUrl: null,
+    imageUrl: "/herbs/anise.jpg",
   },
   {
     name: "Damask Rose",
@@ -7525,7 +7525,7 @@ const herbs = [
     uses: "Anxiety and stress, Sleep, Period-related headache and bloating, Mild laxative (traditional)",
     properties: "Rose oil is rich in citronellol, geraniol and phenylethyl alcohol",
     cautions: "Side effects reported in trials include headache, nausea, vomiting and sneezing.",
-    imageUrl: null,
+    imageUrl: "/herbs/damask-rose.jpg",
   },
   {
     name: "Onion",
@@ -7535,7 +7535,7 @@ const herbs = [
     uses: "Colds (traditional), Patchy hair loss, Scars, Wounds (traditional)",
     properties: "Rich in quercetin and sulfur compounds",
     cautions: "Onion allergy is rarely reported but can be severe, even from cooked onion.",
-    imageUrl: null,
+    imageUrl: "/herbs/onion.jpg",
   },
 ];
 

@@ -399,6 +399,13 @@ const symptoms: { name: string; slug: string; bodySystem: string; description?: 
     description:
       "Weight gain during and after menopause. No herb has been tested for it in menopausal women. Talk to a health professional before using supplements, especially if you take other medicines.",
   },
+  {
+    name: "Weight Loss",
+    slug: "weight-loss",
+    bodySystem: "metabolic",
+    description:
+      "Herbs sold or studied for losing weight. In trials, the extra weight loss has been small at best, and some weight-loss supplements have caused serious harm, including liver damage and heart problems. Talk to a health professional before trying one, especially if you take medicines or have heart or liver problems. See a doctor about weight loss you can't explain.",
+  },
 ];
 
 // Descriptions double as the plain-language definitions shown to visitors.

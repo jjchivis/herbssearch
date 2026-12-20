@@ -7485,7 +7485,7 @@ const herbs = [
     uses: "Sexual problems, Tiredness, Arthritis pain, Nerve pain (traditional)",
     properties: "Contains icariin; may act like estrogen",
     cautions: "Don't use it if you have heart disease: it has been linked to a fast, irregular heartbeat.",
-    imageUrl: null,
+    imageUrl: "/herbs/horny-goat-weed.jpg",
   },
   {
     name: "California Poppy",

@@ -7545,7 +7545,7 @@ const herbs = [
     uses: "Cooking spice, Digestion (traditional), Cholesterol, Bowel recovery after surgery (one trial)",
     properties: "Main active compound: cuminaldehyde",
     cautions: "Cumin allergy is rare but can be severe, even from breathing it in. Not the same plant as black cumin (black seed).",
-    imageUrl: null,
+    imageUrl: "/herbs/cumin.jpg",
   },
   {
     name: "Bay Laurel",
@@ -7555,7 +7555,7 @@ const herbs = [
     uses: "Cooking herb, Blood sugar (one small trial), Cholesterol (one small trial), Breast milk (traditional)",
     properties: "Main essential oil compound: 1,8-cineole",
     cautions: "Swallowed whole leaves have lodged in the throat and pierced the intestine. Can cause allergic skin rashes.",
-    imageUrl: null,
+    imageUrl: "/herbs/bay-laurel.jpg",
   },
   {
     name: "Chaparral",
@@ -7565,7 +7565,7 @@ const herbs = [
     uses: "Colds (traditional), Aches and sprains (traditional), Skin sores (traditional)",
     properties: "Main active compound: NDGA (nordihydroguaiaretic acid)",
     cautions: "Can cause severe liver damage, sometimes needing a liver transplant. Regular tea drinkers have developed kidney cysts and kidney cancer. Memorial Sloan Kettering advises against chaparral products.",
-    imageUrl: null,
+    imageUrl: "/herbs/chaparral.jpg",
   },
   {
     name: "Coltsfoot",
@@ -7575,7 +7575,7 @@ const herbs = [
     uses: "Coughs (traditional), Asthma and bronchitis (traditional), Chest complaints (traditional)",
     properties: "Contains tussilagone and pyrrolizidine alkaloids",
     cautions: "Contains pyrrolizidine alkaloids, which can damage the liver. Wild coltsfoot is easily confused with a toxic plant.",
-    imageUrl: null,
+    imageUrl: "/herbs/coltsfoot.jpg",
   },
   {
     name: "Borage",
@@ -7585,7 +7585,7 @@ const herbs = [
     uses: "Rheumatoid arthritis, Eczema (not effective), Breast milk (traditional)",
     properties: "Seed oil is about 25% gamma-linolenic acid (GLA)",
     cautions: "Contains small amounts of liver-damaging pyrrolizidine alkaloids; use oil certified free of them. Avoid in pregnancy and liver disease. May increase bleeding with blood thinners.",
-    imageUrl: null,
+    imageUrl: "/herbs/borage.jpg",
   },
 ];
 

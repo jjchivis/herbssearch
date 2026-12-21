@@ -7825,7 +7825,7 @@ const herbs = [
     uses: "Food, Iodine, Body fat (one trial)",
     properties: "Very high and variable iodine content",
     cautions: "Can exceed safe iodine limits. Avoid with thyroid disease. Some supplements contain arsenic.",
-    imageUrl: null,
+    imageUrl: "/herbs/kelp.jpg",
   },
   {
     name: "Maqui",

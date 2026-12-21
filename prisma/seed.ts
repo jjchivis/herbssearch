@@ -7885,7 +7885,7 @@ const herbs = [
     uses: "Constipation, IBS with constipation",
     properties: "Rich in vitamin C and fiber",
     cautions: "Kiwi allergy is increasingly common, especially in children, and can be severe.",
-    imageUrl: null,
+    imageUrl: "/herbs/kiwi.jpg",
   },
   {
     name: "Prune",
@@ -7895,7 +7895,7 @@ const herbs = [
     uses: "Constipation, Bone density after menopause",
     properties: "Contains sorbitol and pectin",
     cautions: "In one trial, many people couldn't keep eating 100 g a day; 50 g was easier.",
-    imageUrl: null,
+    imageUrl: "/herbs/prune.jpg",
   },
   {
     name: "Barley",
@@ -7905,7 +7905,7 @@ const herbs = [
     uses: "Cholesterol, Blood sugar after meals",
     properties: "Rich in beta-glucan soluble fiber",
     cautions: "Contains gluten; not safe for celiac disease.",
-    imageUrl: null,
+    imageUrl: "/herbs/barley.jpg",
   },
   {
     name: "Sweet Violet",
@@ -7915,7 +7915,7 @@ const herbs = [
     uses: "Sleep, Cough, Fever (oil on the skin)",
     properties: "Fragrant; edible flowers and leaves",
     cautions: "Trials were small and short; long-term safety by mouth isn't well studied.",
-    imageUrl: null,
+    imageUrl: "/herbs/sweet-violet.jpg",
   },
   {
     name: "Water Hemlock",
@@ -7925,7 +7925,7 @@ const herbs = [
     uses: "None; poisonous",
     properties: "Contains cicutoxin, a seizure-causing poison",
     cautions: "Deadly if eaten, especially the roots. Poisonous to people and livestock.",
-    imageUrl: null,
+    imageUrl: "/herbs/water-hemlock.jpg",
   },
   {
     name: "Fava Bean",
@@ -7935,7 +7935,7 @@ const herbs = [
     uses: "Food; studied in Parkinson's disease",
     properties: "Rich in protein; contains L-DOPA",
     cautions: "Can cause severe anemia (favism) in people with G6PD deficiency, especially children. Can add to Parkinson's medication.",
-    imageUrl: null,
+    imageUrl: "/herbs/fava-bean.jpg",
   },
   {
     name: "Cassava",
@@ -7945,7 +7945,7 @@ const herbs = [
     uses: "Staple food; tapioca",
     properties: "Starchy root; contains linamarin, which releases cyanide",
     cautions: "Raw or poorly processed roots and leaves can cause fatal cyanide poisoning. Relying on poorly processed bitter cassava is linked to konzo, a permanent paralysis.",
-    imageUrl: null,
+    imageUrl: "/herbs/cassava.jpg",
   },
   {
     name: "Poison Hemlock",
@@ -7955,7 +7955,7 @@ const herbs = [
     uses: "None; poisonous",
     properties: "Contains coniine and related alkaloids that act like nicotine",
     cautions: "Every part is poisonous and can be fatal to people, pets and livestock. Can irritate sensitive skin.",
-    imageUrl: null,
+    imageUrl: "/herbs/poison-hemlock.jpg",
   },
   {
     name: "Almond",
@@ -7965,7 +7965,7 @@ const herbs = [
     uses: "Food; studied for cholesterol and blood sugar",
     properties: "Energy-dense nut; may modestly lower LDL cholesterol",
     cautions: "A common tree-nut allergen. Bitter almonds can cause cyanide poisoning. Adding almonds without cutting back other food led to weight gain in one trial.",
-    imageUrl: null,
+    imageUrl: "/herbs/almond.jpg",
   },
   {
     name: "Quince",
@@ -7975,7 +7975,7 @@ const herbs = [
     uses: "Preserves and flavoring; acid reflux; morning sickness",
     properties: "Traditional stomach tonic",
     cautions: "The seeds contain toxins; remove them before eating. Evidence comes from small, short trials.",
-    imageUrl: null,
+    imageUrl: "/herbs/quince.jpg",
   },
 ];
 

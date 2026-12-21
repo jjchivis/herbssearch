@@ -7985,7 +7985,7 @@ const herbs = [
     uses: "None for home use; poisonous",
     properties: "Contains convallatoxin, a heart poison similar to digoxin",
     cautions: "Poisonous if eaten, causing a slow, irregular heartbeat, low blood pressure and seizures. Toxic to cats, dogs and horses.",
-    imageUrl: null,
+    imageUrl: "/herbs/lily-of-the-valley.jpg",
   },
   {
     name: "Sundew",
@@ -7995,7 +7995,7 @@ const herbs = [
     uses: "Cough; corns and warts (Kwakiutl)",
     properties: "Contains naphthoquinones and flavonoids",
     cautions: "Sundew species differ in toxicity; researchers recommend only round-leaved sundew for medicines. Good studies in people are lacking.",
-    imageUrl: null,
+    imageUrl: "/herbs/sundew.jpg",
   },
   {
     name: "Pistachio",
@@ -8005,7 +8005,7 @@ const herbs = [
     uses: "Food; studied for cholesterol and blood pressure",
     properties: "May modestly lower LDL cholesterol and triglycerides",
     cautions: "A tree-nut allergen, closely linked to cashew allergy. Can be contaminated with aflatoxins.",
-    imageUrl: null,
+    imageUrl: "/herbs/pistachio.jpg",
   },
   {
     name: "Strawberry",
@@ -8015,7 +8015,7 @@ const herbs = [
     uses: "Food; studied for heart health and knee pain",
     properties: "May modestly lower total cholesterol",
     cautions: "Strawberry supplementation slightly raised fasting blood sugar in a review of trials.",
-    imageUrl: null,
+    imageUrl: "/herbs/strawberry.jpg",
   },
   {
     name: "Blackthorn",

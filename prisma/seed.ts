@@ -7695,7 +7695,7 @@ const herbs = [
     uses: "Caffeinated tea, Ritual cleansing and vomiting (traditional)",
     properties: "Contains caffeine, theobromine, chlorogenic acids and rutin; no catechins",
     cautions: "The red berries shouldn't be eaten. Caffeine levels vary widely between plants.",
-    imageUrl: null,
+    imageUrl: "/herbs/yaupon.jpg",
   },
   {
     name: "Date Palm",
@@ -7815,7 +7815,7 @@ const herbs = [
     uses: "Food, Cholesterol, Weight, Labor pain (aromatherapy)",
     properties: "Contains hesperidin and limonene; blood oranges contain anthocyanins",
     cautions: "Orange juice reduces absorption of some medicines. Orange allergy can be severe.",
-    imageUrl: null,
+    imageUrl: "/herbs/sweet-orange.jpg",
   },
   {
     name: "Kelp",
@@ -8025,7 +8025,7 @@ const herbs = [
     uses: "Food (sloes); traditional remedy",
     properties: "Sloes are rich in antioxidant polyphenols",
     cautions: "The seed kernels are harmful if eaten. Harmful to dogs, rabbits and rodents.",
-    imageUrl: null,
+    imageUrl: "/herbs/blackthorn.jpg",
   },
 ];
 

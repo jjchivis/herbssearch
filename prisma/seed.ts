@@ -7705,7 +7705,7 @@ const herbs = [
     uses: "Food, Late pregnancy and labor (traditional), Breast milk",
     properties: "Dates have a low glycemic index",
     cautions: "Some people are allergic to dates, with possible reactions to related pollens and foods. Safety in late pregnancy was rarely checked.",
-    imageUrl: null,
+    imageUrl: "/herbs/date-palm.jpg",
   },
   {
     name: "Buckwheat",
@@ -7715,7 +7715,7 @@ const herbs = [
     uses: "Food, Cholesterol and blood sugar (mixed evidence), Leg swelling (herb tea)",
     properties: "Rich in rutin; contains fagopyrins, which can cause sun sensitivity",
     cautions: "Can cause serious allergic reactions, including anaphylaxis. Large amounts of sprouts, leaves or flowers can make skin sensitive to sunlight.",
-    imageUrl: null,
+    imageUrl: "/herbs/buckwheat.jpg",
   },
   {
     name: "Wasabi",
@@ -7725,7 +7725,7 @@ const herbs = [
     uses: "Spice, Memory (one trial), Chronic fatigue symptoms (one small study)",
     properties: "Main compound: 6-methylsulfinylhexyl isothiocyanate (6-MSITC)",
     cautions: "Eating a large amount at once triggered stress-related heart muscle weakening in one reported case.",
-    imageUrl: null,
+    imageUrl: "/herbs/wasabi.jpg",
   },
   {
     name: "Carob",
@@ -7735,7 +7735,7 @@ const herbs = [
     uses: "Food, Cholesterol, Infant diarrhea, Thickening baby formula, Male fertility (traditional)",
     properties: "Pods rich in fiber and tannins",
     cautions: "Allergy to carob gum and carob pods has been reported. Children with peanut allergy tolerated cooked carob in a small study.",
-    imageUrl: null,
+    imageUrl: "/herbs/carob.jpg",
   },
   {
     name: "Ylang Ylang",

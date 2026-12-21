@@ -7595,7 +7595,7 @@ const herbs = [
     uses: "Asthma (traditional), Sore throat (traditional), Quitting smoking (not effective)",
     properties: "Main compound: lobeline, which acts on the same receptors as nicotine",
     cautions: "Causes dizziness, nausea and vomiting, and higher doses can slow breathing. Don't use with any product that contains nicotine.",
-    imageUrl: null,
+    imageUrl: "/herbs/lobelia.jpg",
   },
   {
     name: "Mayapple",
@@ -7615,7 +7615,7 @@ const herbs = [
     uses: "Cooking spice, Indigestion, IBS, Asthma (traditional)",
     properties: "Gum resin containing sulfur compounds and sesquiterpene coumarins",
     cautions: "Don't give to babies: asafoetida colic remedies have caused life-threatening methemoglobinemia.",
-    imageUrl: null,
+    imageUrl: "/herbs/asafoetida.jpg",
   },
   {
     name: "Eucommia",
@@ -7625,7 +7625,7 @@ const herbs = [
     uses: "Tonic (traditional), Blood pressure (one small trial), Bones (animal studies)",
     properties: "Leaves contain 1–5.5% chlorogenic acid",
     cautions: "High doses taken for 13 weeks damaged the kidneys in rats. Side effects were mild in a 4-week human trial.",
-    imageUrl: null,
+    imageUrl: "/herbs/eucommia.jpg",
   },
   {
     name: "Grapefruit",
@@ -7635,7 +7635,7 @@ const herbs = [
     uses: "Food, Weight loss (mixed results), Blood pressure (small effect)",
     properties: "Contains vitamin C and potassium, the flavonoid naringin and furanocoumarins",
     cautions: "Interacts with many medicines, including some statins, blood pressure drugs and transplant drugs. Ask a pharmacist before having grapefruit or its juice with any medicine.",
-    imageUrl: null,
+    imageUrl: "/herbs/grapefruit.jpg",
   },
 ];
 

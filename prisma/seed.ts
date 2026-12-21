@@ -7835,7 +7835,7 @@ const herbs = [
     uses: "Blood sugar after meals, Dry eyes",
     properties: "Rich in anthocyanins (delphinidins)",
     cautions: "Trials were small and short; long-term safety isn't known.",
-    imageUrl: null,
+    imageUrl: "/herbs/maqui.jpg",
   },
   {
     name: "Lingonberry",
@@ -7845,7 +7845,7 @@ const herbs = [
     uses: "Food, Bladder infections (with cranberry), Colds and sore throat (traditional)",
     properties: "Contains catechin and anthocyanins",
     cautions: "Allergy is rare but has been reported.",
-    imageUrl: null,
+    imageUrl: "/herbs/lingonberry.jpg",
   },
   {
     name: "Jerusalem Artichoke",
@@ -7855,7 +7855,7 @@ const herbs = [
     uses: "Food, Gut bacteria, Blood sugar",
     properties: "Rich in inulin (prebiotic fiber)",
     cautions: "Can cause gas, especially in large amounts.",
-    imageUrl: null,
+    imageUrl: "/herbs/jerusalem-artichoke.jpg",
   },
   {
     name: "Broadleaf Plantain",
@@ -7865,7 +7865,7 @@ const herbs = [
     uses: "Burns and wounds (traditional), Cough, Pressure sores",
     properties: "Contains quercetin",
     cautions: "Eating large amounts may lower blood pressure.",
-    imageUrl: null,
+    imageUrl: "/herbs/broadleaf-plantain.jpg",
   },
   {
     name: "Oleander",
@@ -7875,7 +7875,7 @@ const herbs = [
     uses: "Ornamental only",
     properties: "Contains oleandrin, a cardiac glycoside",
     cautions: "Deadly if eaten. Don't burn it. Wear gloves. Toxic to pets and horses.",
-    imageUrl: null,
+    imageUrl: "/herbs/oleander.jpg",
   },
 ];
 

@@ -20,7 +20,10 @@ export function herbPath(herb: { name: string }) {
 
 // Renaming a herb changes its address. Add the old address here
 // ("old-slug": "new-slug") so links and search results that use it still work.
-export const RENAMED_HERB_SLUGS: Record<string, string> = {};
+export const RENAMED_HERB_SLUGS: Record<string, string> = {
+  // Merged into Black Walnut on 2026-12-20.
+  "green-walnut-hull": "black-walnut",
+};
 
 // Address <-> database id for every herb, looked up once per deployment and
 // refreshed daily, so resolving an address (or rejecting a made-up one) costs

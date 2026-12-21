@@ -7795,7 +7795,7 @@ const herbs = [
     uses: "Insect repellent, Folk abortion use (dangerous)",
     properties: "Oil rich in pulegone, which the liver turns into a toxic compound",
     cautions: "Don't take it by mouth. Never use it in pregnancy or give it to children.",
-    imageUrl: null,
+    imageUrl: "/herbs/pennyroyal.jpg",
   },
   {
     name: "Bibhitaki",
@@ -7805,7 +7805,7 @@ const herbs = [
     uses: "Triphala (Ayurveda), High uric acid, Oral health",
     properties: "Rich in tannins, gallic acid and ellagic acid",
     cautions: "Triphala may interact with medicines processed by the liver.",
-    imageUrl: null,
+    imageUrl: "/herbs/bibhitaki.jpg",
   },
   {
     name: "Sweet Orange",

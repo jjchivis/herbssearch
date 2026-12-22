@@ -33,11 +33,10 @@ export const metadata: Metadata = {
 };
 
 /**
- * Founder photograph. Leave as null to show the botanical illustration instead.
- * To use a photo, add it to public/brand/ (portrait, about 4:5, at least
- * 800px wide) and set its path here, e.g. "/brand/jazmin-sefah.jpg".
+ * Founder portrait card. The picture already carries the founder's name and
+ * title, so it is shown whole (square, never cropped) and without a caption.
  */
-const FOUNDER_PHOTO: string | null = null;
+const FOUNDER_PHOTO = "/brand/jazmin-sefah.webp";
 
 const FOUNDER = {
   name: "Jazmin Sefah",
@@ -266,39 +265,23 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <figure className="mx-auto w-full max-w-sm">
+          <figure className="mx-auto w-full max-w-md">
             <div className="relative">
               <div
                 aria-hidden="true"
                 className="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl border border-[var(--border)]"
               />
               <div className="relative overflow-hidden rounded-2xl border-4 border-[var(--background)] bg-[var(--background)] shadow-[0_24px_40px_-24px_rgba(31,54,22,0.55)]">
-                {FOUNDER_PHOTO ? (
-                  <Image
-                    src={FOUNDER_PHOTO}
-                    alt={`${FOUNDER.name}, founder of Herbs Search`}
-                    width={800}
-                    height={1000}
-                    sizes="(min-width: 768px) 384px, 90vw"
-                    className="aspect-[4/5] h-auto w-full object-cover"
-                  />
-                ) : (
-                  <Image
-                    src="/herbs/elderberry.jpg"
-                    alt="Antique-style botanical illustration of elderberry, with flowers, leaves and berry clusters"
-                    width={660}
-                    height={1001}
-                    sizes="(min-width: 768px) 384px, 90vw"
-                    className="h-auto w-full"
-                  />
-                )}
+                <Image
+                  src={FOUNDER_PHOTO}
+                  alt={`Meet our founder: ${FOUNDER.name}, Founder & Chief Executive Officer of Herbs Search, LLC`}
+                  width={1254}
+                  height={1254}
+                  sizes="(min-width: 768px) 420px, 90vw"
+                  className="h-auto w-full"
+                />
               </div>
             </div>
-            <figcaption className="mt-5 text-center font-mono text-[10px] tracking-wide text-[var(--muted)]">
-              {FOUNDER_PHOTO
-                ? `${FOUNDER.name}, Founder & CEO`
-                : "Elderberry, from the Herbs Search library"}
-            </figcaption>
           </figure>
         </div>
       </section>

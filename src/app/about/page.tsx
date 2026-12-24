@@ -36,7 +36,7 @@ export const metadata: Metadata = {
  * Founder portrait card. The picture already carries the founder's name and
  * title, so it is shown whole (square, never cropped) and without a caption.
  */
-const FOUNDER_PHOTO = "/brand/jazmin-sefah-portrait.webp";
+const FOUNDER_PHOTO = "/brand/jazmin-sefah-founder.webp";
 
 const FOUNDER = {
   name: "Jazmin Sefah",

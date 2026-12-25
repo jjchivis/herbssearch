@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The newsletter files are read when sending, so they must be deployed too.
+  outputFileTracingIncludes: {
+    "/admin/newsletters": ["./src/content/newsletters/*.html"],
+    "/admin/newsletters/preview": ["./src/content/newsletters/*.html"],
+    "/the-botanical-edit": ["./src/content/newsletters/*.html"],
+    "/the-botanical-edit/*": ["./src/content/newsletters/*.html"],
+    "/api/cron/newsletter": ["./src/content/newsletters/*.html"],
+  },
   images: {
     // Pictures are resized at build time by scripts/build-image-copies.mjs, so
     // pages never depend on Vercel's image service or its usage allowance.

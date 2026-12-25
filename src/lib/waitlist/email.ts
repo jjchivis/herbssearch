@@ -6,19 +6,32 @@ import { confirmToken, preferencesToken, surveyRef } from "./tokens";
 // package). Without RESEND_API_KEY, local development prints the email to the
 // server log so the whole flow can be tried before Resend is set up.
 //
-// This file only sends confirmation emails that a visitor asked for by filling
-// in a form. Nothing here sends the marketplace launch announcement; that
-// needs the business owner's go-ahead and a separate sending step.
+// The emails written here are confirmations that a visitor asked for by filling
+// in a form. Newsletters are in newsletter.ts. Nothing sends the marketplace
+// launch announcement; that needs the business owner's go-ahead and a separate
+// sending step.
 
-type Message = {
+export type Message = {
   to: string;
   subject: string;
   text: string;
   html: string;
   headers?: Record<string, string>;
+  /** Resend ignores a repeat of the same key for 24 hours. */
+  idempotencyKey?: string;
 };
 
-export async function sendEmail(message: Message): Promise<void> {
+/** Resend answered and refused the email, so it definitely wasn't sent. */
+export class EmailRejectedError extends Error {
+  constructor(
+    readonly status: number,
+    detail: string,
+  ) {
+    super(`Resend returned ${status}: ${detail}`);
+  }
+}
+
+export async function sendEmail({ idempotencyKey, ...message }: Message): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     if (process.env.VERCEL_ENV === "production") {
@@ -32,10 +45,18 @@ export async function sendEmail(message: Message): Promise<void> {
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
-    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+      ...(idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {}),
+    },
     body: JSON.stringify({ from, reply_to: process.env.EMAIL_REPLY_TO || undefined, ...message }),
   });
-  if (!res.ok) throw new Error(`Resend returned ${res.status}: ${await res.text()}`);
+  if (res.ok) return;
+  const detail = await res.text().catch(() => "");
+  // A 5xx can happen after the email was accepted, so it isn't a clear no.
+  if (res.status >= 500) throw new Error(`Resend returned ${res.status}: ${detail}`);
+  throw new EmailRejectedError(res.status, detail);
 }
 
 /**
@@ -55,7 +76,7 @@ export function preferencesUrl(subscriberId: string) {
   return `${linkBase()}/email/preferences?s=${subscriberId}&t=${preferencesToken(subscriberId)}`;
 }
 
-function unsubscribeHeaders(subscriberId: string) {
+export function unsubscribeHeaders(subscriberId: string) {
   const url = `${linkBase()}/api/email/unsubscribe?s=${subscriberId}&t=${preferencesToken(subscriberId)}`;
   return { "List-Unsubscribe": `<${url}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" };
 }

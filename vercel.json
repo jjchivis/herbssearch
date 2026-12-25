@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [{ "path": "/api/cron/newsletter", "schedule": "*/10 4-6 * * *" }],
   "routes": [
     {
       "src": "/(.*)",

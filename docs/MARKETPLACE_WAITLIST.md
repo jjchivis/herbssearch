@@ -176,6 +176,35 @@ npm run test:waitlist     # unit tests for validation, tokens and CSV
 run if `.env.marketplace` points at the live database. Without
 `RESEND_API_KEY`, emails are printed to the server log.
 
+## Sending the monthly newsletter
+
+`/admin/newsletters` (same password as the dashboard) previews each issue,
+sends a test, and takes the owner's approval. Approved issues go out by
+themselves at their `sendAt` time to `marketingConsent = true`, confirmed,
+not-unsubscribed people.
+
+To add an issue: save the email as `src/content/newsletters/YYYY-MM.html` with
+`{{unsubscribe_url}}` as the unsubscribe link, and add an entry with its
+subject and `sendAt` to `index.ts` there. Nothing can be sent before `sendAt`,
+and editing an approved issue cancels its approval.
+
+- **Public page.** From `sendAt`, each issue can also be read at
+  `/the-botanical-edit`, and "The Botanical Edit" appears in the site menu.
+  Before then the page answers 404 and nothing links to it. This goes by date
+  only; it doesn't wait for the email approval.
+- **Timer.** `vercel.json` calls `/api/cron/newsletter` every 10 minutes from
+  04:00 to 06:59 UTC, which covers midnight Eastern all year. It sends up to 40
+  people per call and keeps trying for 48 hours. Setting `CRON_SECRET` in
+  Vercel makes the address refuse other callers; without it, a visit can only
+  start a send that is already approved and due.
+- **No duplicates.** `NewsletterDelivery` has one row per person per issue,
+  written before the email is sent. Refused emails are retried; emails with no
+  clear answer are retried only while Resend's idempotency key protects them.
+- **Where it works.** Only on the live site. Previews and plain local copies
+  refuse, because they share the live database but can't send.
+  `npm run dev:waitlist` is a practice copy that prints emails to the log.
+- `npm run test:newsletter` tests all of this on the practice database.
+
 ## The launch announcement
 
 Not built, on purpose. When the business owner authorises it, send only to

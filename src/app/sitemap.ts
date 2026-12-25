@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { publishedVideos } from "@/content/herbal-kitchen/videos";
+import { publishedIssues } from "@/content/newsletters";
 import { absoluteUrl } from "@/lib/site-url";
 import { assertUniqueHerbSlugs, herbPath } from "@/lib/herb-slugs";
 
@@ -47,6 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...traditions.map((t) => ({ url: absoluteUrl(`/traditions/${t.slug}`), priority: 0.5 })),
     ...compounds.map((c) => ({ url: absoluteUrl(`/compounds/${c.slug}`), priority: 0.5 })),
     ...preparations.map((p) => ({ url: absoluteUrl(`/preparations/${p.slug}`), priority: 0.5 })),
+    ...publishedIssues().map((i) => ({ url: absoluteUrl(`/the-botanical-edit/${i.slug}`), lastModified: i.sendAt, priority: 0.6 })),
     ...publishedVideos().map((v) => ({
       url: absoluteUrl(`/herbal-kitchen/${v.slug}`),
       lastModified: v.publishedAt,

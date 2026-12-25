@@ -11,7 +11,8 @@
     "postinstall": "prisma generate",
     "content:check": "node scripts/check-content.mjs",
     "test:waitlist": "tsx --test src/lib/waitlist/*.test.ts",
-    "dev:waitlist": "sh scripts/with-marketplace-env.sh next dev --port 3004"
+    "test:newsletter": "NEWSLETTER_PRACTICE=1 sh scripts/with-marketplace-env.sh tsx --test src/lib/waitlist/newsletter.db-test.ts",
+    "dev:waitlist": "NEWSLETTER_PRACTICE=1 sh scripts/with-marketplace-env.sh next dev --port 3004"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.0",

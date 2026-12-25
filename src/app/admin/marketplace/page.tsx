@@ -70,11 +70,16 @@ export default async function MarketplaceDashboard({ searchParams }: PageProps<"
             and none of these figures should be presented as sales.
           </p>
         </div>
-        <form action={adminSignOut}>
-          <button type="submit" className="text-sm text-[var(--muted)] underline underline-offset-2 hover:text-[var(--highlight)]">
-            Sign out
-          </button>
-        </form>
+        <div className="flex items-center gap-5 text-sm">
+          <Link href="/admin/newsletters" className="text-[var(--foreground)] underline underline-offset-2 hover:text-[var(--highlight)]">
+            The Botanical Edit
+          </Link>
+          <form action={adminSignOut}>
+            <button type="submit" className="text-[var(--muted)] underline underline-offset-2 hover:text-[var(--highlight)]">
+              Sign out
+            </button>
+          </form>
+        </div>
       </header>
 
       {/* FILTERS: one row above everything they control. */}

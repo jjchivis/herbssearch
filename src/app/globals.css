@@ -112,3 +112,22 @@ body {
     color: #000;
   }
 }
+
+/* The Botanical Edit on the website. Issues are written as emails with their
+   own inline styles; this puts back what the site's reset removes and repeats
+   the email's phone layout. */
+.botanical-issue {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f3616;
+}
+.botanical-issue ul { list-style: disc; }
+.botanical-issue ol { list-style: decimal; }
+@media (max-width: 600px) {
+  .botanical-issue .inset { padding-left: 22px !important; padding-right: 22px !important; }
+  .botanical-issue .masthead { font-size: 39px !important; line-height: 43px !important; }
+  .botanical-issue .headline { font-size: 29px !important; line-height: 34px !important; }
+  .botanical-issue .stack { display: block !important; width: 100% !important; box-sizing: border-box !important; }
+  .botanical-issue .image-cell { padding: 0 0 18px !important; }
+  .botanical-issue .portrait { width: 100% !important; max-width: 340px !important; margin: 0 auto !important; }
+  .botanical-issue .recipe-pad { padding: 20px 16px !important; }
+}

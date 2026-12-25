@@ -352,10 +352,36 @@ model Subscriber {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  surveyResponse SurveyResponse?
+  surveyResponse       SurveyResponse?
+  newsletterDeliveries NewsletterDelivery[]
 
   @@index([createdAt])
   @@index([source])
+}
+
+// The owner's go-ahead for a newsletter issue. contentHash is the exact version
+// that was approved; if the issue changes afterwards it must be approved again.
+model NewsletterApproval {
+  issue       String   @id
+  contentHash String
+  approvedAt  DateTime @default(now())
+}
+
+// Who has been sent which newsletter issue. The unique pair is what stops
+// anyone getting the same issue twice. See src/lib/waitlist/newsletter.ts.
+model NewsletterDelivery {
+  id           String     @id @default(cuid())
+  // Issue slug from src/content/newsletters, e.g. "2027-01".
+  issue        String
+  subscriberId String
+  subscriber   Subscriber @relation(fields: [subscriberId], references: [id], onDelete: Cascade)
+  // "SENDING" (reserved, or no clear answer), "SENT" or "FAILED".
+  status       String
+  claimedAt    DateTime
+  sentAt       DateTime?
+
+  @@unique([issue, subscriberId])
+  @@index([subscriberId])
 }
 
 model SurveyResponse {

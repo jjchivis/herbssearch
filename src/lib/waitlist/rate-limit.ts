@@ -12,6 +12,7 @@ export const LIMITS = {
   survey: { name: "survey", max: 5, windowSeconds: 60 * 60 },
   surveyStart: { name: "survey-start", max: 20, windowSeconds: 60 * 60 },
   emailAction: { name: "email-action", max: 20, windowSeconds: 10 * 60 },
+  newsletterTest: { name: "newsletter-test", max: 10, windowSeconds: 10 * 60 },
   adminSignIn: { name: "admin-sign-in", max: 5, windowSeconds: 15 * 60 },
 } satisfies Record<string, Limit>;
 
